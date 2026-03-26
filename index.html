@@ -1,71 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Soul</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Soul | Mental Health Support</title>
+    <meta name="description" content="A powerful tool to overcome stress, anxiety, and negative thoughts. Self-identify your mental health status and find guidance.">
+    <link rel="icon" type="image/webp" href="logo.webp">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
- <!-- LOGO INTRO -->
-<div id="logo-intro">
-    <img src="logo.png" alt="logo">
-    <h1>Happy Soul</h1>
-    <button id="beginBtn" onclick="startWebsite()">Let's Begin</button>
-</div>
-<!-- NAVBAR -->
-<header>
-    <div>
-        <img src="Logo.png" alt="Logo">
-        <h1 class="logo">Happy Soul</h1>
-        <h2>A Web application which is design to self-identify our mental health status and provides guidance for support.
-             </h2>
-        <h2>This application serves as a powerful tool to overcome our stress , anxiety and helps you to handle your negative thoughts.​
-            </h2>
+    <!-- LOGO INTRO -->
+    <div id="logo-intro">
+        <img src="logo.webp" alt="Happy Soul Logo">
+        <h1>Happy Soul</h1>
+        <button id="beginBtn" onclick="startWebsite()">Let's Begin</button>
     </div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#login">Login</a>
-        <a href="#services">Services</a>
-    </nav>
-</header>
 
-<!-- HOME -->
-<section id="home" class="section hero">
-    <h2>Resolve all your mental problems</h2>
-    <p>Reduce stress, stay positive, and improve your mental health</p>
-    <button onclick="scrollToLogin()">Get Started</button>
-</section>
+    <!-- NAVBAR -->
+    <header>
+        <div class="header-left">
+            <img src="logo.webp" alt="Happy Soul Logo">
+            <span class="logo">Happy Soul</span>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#login">Login</a>
+            <a href="#services">Services</a>
+        </nav>
+    </header>
 
-<!-- LOGIN -->
-<section id="login" class="section login">
-    <h2>Login</h2>
+    <main>
+        <!-- HERO -->
+        <section id="home" class="section hero">
+            <div class="hero-content">
+                <h2>Resolve all your mental problems</h2>
+                <p>Reduce stress, stay positive, and improve your mental health with our AI-guided support system.</p>
+                <button onclick="scrollToLogin()">Get Started</button>
+            </div>
+        </section>
 
-    <div class="login-box">
-        <input type="text" id="username" placeholder="Enter Username">
-        <input type="password" id="password" placeholder="Enter Password">
-        <button onclick="login()">Login</button>
-        <p id="message"></p>
-    </div>
-</section>
+        <!-- LOGIN -->
+        <section id="login" class="section login">
+            <h2>Welcome Back</h2>
+            <div class="login-box">
+                <input type="text" id="username" placeholder="Username" aria-label="Username">
+                <input type="password" id="password" placeholder="Password" aria-label="Password">
+                <button onclick="login()">Login</button>
+                <p id="message"></p>
+            </div>
+        </section>
 
-<!-- SERVICES -->
-<section id="services" class="section services">
-    <h2>Our Services</h2>
+        <!-- SERVICES -->
+        <section id="services" class="section services">
+            <h2>Our Services</h2>
+            <div class="cards">
+                <div class="card blue" id="service-ai">
+                    <span>🤖</span>
+                    Talk to AI Bot
+                </div>
+                <div class="card orange" id="service-therapist">
+                    <span>👩‍⚕️</span>
+                    Contact Therapist
+                </div>
+                <div class="card pink" id="service-selfcare">
+                    <span>🧘</span>
+                    Self-care Exercises
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <div class="cards">
-        <div class="card blue">🤖 Talk to AI Bot</div>
-        <div class="card orange">👩‍⚕️ Contact Therapist</div>
-        <div class="card pink">🧘 Self-care Exercises</div>
-    </div>
-</section>
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Happy Soul | Designed with ❤️ by Aejaz</p>
+    </footer>
 
-<!-- FOOTER -->
-<footer>
-    <p>© 2026 Happy Soul | Made by Aejaz</p>
-</footer>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
-</html>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "happy-soul-website",
+  "version": "1.0.0",
+  "description": "Happy Soul - A premium mental health guidance website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "Aejaz",
+  "license": "ISC"
+}
